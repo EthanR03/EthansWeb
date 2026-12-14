@@ -9,6 +9,19 @@ export type Role = {
 
 export const experience: Role[] = [
   {
+    title: "QA Tester I",
+    org: "Experis (Client: Amazon Games)",
+    location: "Tempe, AZ",
+    dates: "Sep 2026 — Present",
+    bullets: [
+      "Execute test plans and test cases on pre-release game builds, including functional, smoke, and regression testing passes.",
+      "Identify, reproduce, and document defects with clear reproduction steps, expected vs. actual results, and supporting evidence.",
+      "Verify bug fixes on new builds and regress resolved issues to confirm stability ahead of release milestones.",
+      "Collaborate with QA leads and development teams to prioritize issues and communicate build health.",
+    ],
+    tech: ["Functional Testing", "Regression Testing", "Smoke Testing", "Defect Reporting"],
+  },
+  {
     title: "ServiceNow Developer Intern",
     org: "KeenStack",
     location: "Chandler, AZ",
